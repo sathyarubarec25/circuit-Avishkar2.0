@@ -1,0 +1,17 @@
+# Day 3 - Computer Information
+
+import platform
+
+print("===== COMPUTER INFORMATION =====")
+
+print("System:", platform.system())
+print("Computer Name:", platform.node())
+print("Operating System:", platform.platform())
+print("Processor:", platform.processor())
+print("Python Version:", platform.python_version())
+
+print("\nComputer Hardware Basics:")
+print("CPU  - Performs processing operations")
+print("RAM  - Temporarily stores running data")
+print("ROM  - Stores permanent instructions")
+print("HDD/SSD - Stores files and applications")
